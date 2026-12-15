@@ -112,3 +112,5 @@ Close with the reward beats ([state-layer §11](references/state-layer.md#11-pro
 ## Reference
 
 See [`guides/proof-assets.md`](../../guides/proof-assets.md) for the four formats (case study, personal site, portfolio, proof link), confidentiality strategies, and role-specific examples that ground this skill.
+
+**Full guide for the user:** [Proof assets for job seekers: show the work behind your claims](https://remotivated.com/resources/proof-assets-for-job-seekers?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=skill-proof-asset-creator) on remotivated.com is the long-form article, with worked examples for ten kinds of role. Offer it only if the user wants background; no step in this skill opens it or depends on it.

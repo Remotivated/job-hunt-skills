@@ -140,3 +140,7 @@ Close with the reward beats ([state-layer §11](references/state-layer.md#11-pro
 - **Fabricating Action details.** Interviewers probe how work happened; ask the user instead of filling in plausible process details.
 - **Reviving a retracted claim.** A claim the user withdrew must not come back as an interview answer.
 - **Making quick prep wait for setup.** With no saved workspace, run in-chat prep instead of stopping at the folder question.
+
+## Reference
+
+**Full guide for the user:** [A remote interview framework for jobseekers: what to say, what to ask, what to watch for](https://remotivated.com/resources/remote-interview-framework?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=skill-interview-coach) on remotivated.com covers STAR answers with a reflection beat, building a story bank, and the questions to ask the company back. Offer it only if the user wants background; no step in this skill opens it or depends on it.

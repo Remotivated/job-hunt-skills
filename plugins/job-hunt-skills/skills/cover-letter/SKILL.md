@@ -126,3 +126,7 @@ Export the saved cover letter (`my-documents/applications/{id}/coverletter.md`, 
 - **Skipping claim-check.** LLMs are prone to synthesized claims and need verification.
 - **Reusing last week's letter.** A letter that shares its opening, closing, or story wording with the user's recent letters reads as a template. The check before save compares them for this reason.
 - **Handing the posting back.** Their word for the same thing helps the reader; their sentences read as the job ad copied.
+
+## Reference
+
+**Further reading for the user:** [The job hunt prompt library: cover letter](https://remotivated.com/resources/job-hunt-prompt-library?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=skill-cover-letter#7-cover-letter-proof-not-flattery) on remotivated.com has a copy-paste version of the proof-first letter for any chat assistant. Offer it only if the user wants background; no step in this skill opens it or depends on it.

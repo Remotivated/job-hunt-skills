@@ -14,6 +14,8 @@ Most paid "AI for job seekers" tools optimize for volume: auto-applying at scale
 
 It also compounds. Every verified bullet, story, or proof point you confirm during one application is offered for capture into your canonical files, so each tailoring starts from richer source material than the last.
 
+> **Read the full guide:** [Nothing earned is lost: build a job search that compounds](https://remotivated.com/resources/nothing-earned-is-lost?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-guide) explains the thinking behind this toolkit, and why a job search should get easier with every application.
+
 ## Contents
 
 - [Start Here](#start-here) — pick your install path
@@ -190,27 +192,27 @@ Cowork is best when you want the agent to work through a multi-step task while k
 
 ## Start With These Skills
 
-| Skill | Use it when... |
-| --- | --- |
-| [get-started](plugins/job-hunt-skills/skills/get-started/SKILL.md) | You are new and want the fastest path to a first draft. |
-| [resume-builder](plugins/job-hunt-skills/skills/resume-builder/SKILL.md) | You want to build or update a resume/CV-format work document. |
-| [opportunity-evaluator](plugins/job-hunt-skills/skills/opportunity-evaluator/SKILL.md) | You found a posting and want a pursue, hold, or skip call backed by your own experience before you invest time. |
-| [resume-tailor](plugins/job-hunt-skills/skills/resume-tailor/SKILL.md) | You have a specific job posting and want targeted materials. |
-| [company-research](plugins/job-hunt-skills/skills/company-research/SKILL.md) | You want to decide whether a company or role is worth your time. |
-| [cover-letter](plugins/job-hunt-skills/skills/cover-letter/SKILL.md) | You only need a specific cover letter. |
+| Skill | Use it when... | Guide |
+| --- | --- | --- |
+| [get-started](plugins/job-hunt-skills/skills/get-started/SKILL.md) | You are new and want the fastest path to a first draft. | [Read the full guide](https://remotivated.com/resources/nothing-earned-is-lost?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-get-started) |
+| [resume-builder](plugins/job-hunt-skills/skills/resume-builder/SKILL.md) | You want to build or update a resume/CV-format work document. | [Read the full guide](https://remotivated.com/resources/nothing-earned-is-lost?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-resume-builder) |
+| [opportunity-evaluator](plugins/job-hunt-skills/skills/opportunity-evaluator/SKILL.md) | You found a posting and want a pursue, hold, or skip call backed by your own experience before you invest time. | [Read the full guide](https://remotivated.com/resources/job-hunt-prompt-library?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-opportunity-evaluator#2-opportunity-evaluator-should-you-go-for-this-one) |
+| [resume-tailor](plugins/job-hunt-skills/skills/resume-tailor/SKILL.md) | You have a specific job posting and want targeted materials. | [Read the full guide](https://remotivated.com/resources/tailor-the-argument-not-the-facts?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-resume-tailor) |
+| [company-research](plugins/job-hunt-skills/skills/company-research/SKILL.md) | You want to decide whether a company or role is worth your time. | [Read the full guide](https://remotivated.com/resources/how-to-research-a-company-before-applying?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-company-research) |
+| [cover-letter](plugins/job-hunt-skills/skills/cover-letter/SKILL.md) | You only need a specific cover letter. | [Read the full guide](https://remotivated.com/resources/job-hunt-prompt-library?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-cover-letter#7-cover-letter-proof-not-flattery) |
 
 Once you have traction, add [interviewing](plugins/job-hunt-skills/skills/interviewing/SKILL.md) to manage interview-stage notes, [interview-coach](plugins/job-hunt-skills/skills/interview-coach/SKILL.md) for deep prep, and [resume-auditor](plugins/job-hunt-skills/skills/resume-auditor/SKILL.md) for a harder critique.
 
 ### Optional Skills
 
-| Skill | What it does |
-| --- | --- |
-| [resume-auditor](plugins/job-hunt-skills/skills/resume-auditor/SKILL.md) | Gives direct resume feedback instead of generic praise. |
-| [interview-coach](plugins/job-hunt-skills/skills/interview-coach/SKILL.md) | Builds an interview prep brief from your actual experience. |
-| [interviewing](plugins/job-hunt-skills/skills/interviewing/SKILL.md) | Tracks interview stages, notes, and follow-ups. |
-| [linkedin-optimizer](plugins/job-hunt-skills/skills/linkedin-optimizer/SKILL.md) | Audits and rewrites LinkedIn sections. |
-| [proof-asset-creator](plugins/job-hunt-skills/skills/proof-asset-creator/SKILL.md) | Helps turn experience into case studies and portfolio proof. |
-| [claim-check](plugins/job-hunt-skills/skills/claim-check/SKILL.md) | Checks final materials for unsupported or inflated claims. |
+| Skill | What it does | Guide |
+| --- | --- | --- |
+| [resume-auditor](plugins/job-hunt-skills/skills/resume-auditor/SKILL.md) | Gives direct resume feedback instead of generic praise. | [Read the full guide](https://remotivated.com/resources/job-hunt-prompt-library?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-resume-auditor#1-resume-audit-the-30-second-test) |
+| [interview-coach](plugins/job-hunt-skills/skills/interview-coach/SKILL.md) | Builds an interview prep brief from your actual experience. | [Read the full guide](https://remotivated.com/resources/remote-interview-framework?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-interview-coach) |
+| [interviewing](plugins/job-hunt-skills/skills/interviewing/SKILL.md) | Tracks interview stages, notes, and follow-ups. | [Read the full guide](https://remotivated.com/resources/sustainable-job-search-system?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-interviewing) |
+| [linkedin-optimizer](plugins/job-hunt-skills/skills/linkedin-optimizer/SKILL.md) | Audits and rewrites LinkedIn sections. | [Read the full guide](https://remotivated.com/resources/job-hunt-prompt-library?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-linkedin-optimizer#8-linkedin-audit-the-credibility-read) |
+| [proof-asset-creator](plugins/job-hunt-skills/skills/proof-asset-creator/SKILL.md) | Helps turn experience into case studies and portfolio proof. | [Read the full guide](https://remotivated.com/resources/proof-assets-for-job-seekers?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-proof-asset-creator) |
+| [claim-check](plugins/job-hunt-skills/skills/claim-check/SKILL.md) | Checks final materials for unsupported or inflated claims. | [Read the full guide](https://remotivated.com/resources/tailor-the-argument-not-the-facts?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=readme-claim-check) |
 
 ## Use The Prompts
 

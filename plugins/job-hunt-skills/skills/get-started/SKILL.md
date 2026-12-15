@@ -157,3 +157,7 @@ Then point to the best next action:
 ## When not to use this skill
 
 If the user already has `my-documents/resume.md` or `my-documents/cv.md` and is asking for an update, tweak, or rebuild, invoke `resume-builder` directly. If they already have a source document and just want to tailor to a posting, use `resume-tailor` directly.
+
+## Reference
+
+**Full guide for the user:** [Nothing earned is lost: build a job search that compounds](https://remotivated.com/resources/nothing-earned-is-lost?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=skill-get-started) on remotivated.com explains the idea behind this toolkit: write the work down once, and every later application starts ahead. Offer it only if the user wants background; no step in this skill opens it or depends on it.
