@@ -107,3 +107,4 @@ Close with the reward beats ([state-layer §11](references/state-layer.md#11-pro
 
 - [`guides/proof-assets.md`](../../guides/proof-assets.md) — formats and curation rules for the Featured section.
 - [`guides/networking-guide.md`](../../guides/networking-guide.md) — the 3/1/1 rhythm and "engage before you DM" approach LinkedIn rewrites should support, not compete with.
+- **Further reading for the user:** [The job hunt prompt library: LinkedIn audit](https://remotivated.com/resources/job-hunt-prompt-library?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=skill-linkedin-optimizer#8-linkedin-audit-the-credibility-read) on remotivated.com has a copy-paste version for any chat assistant: the five-second headline read, then a section-by-section audit. Offer it only if the user wants background; no step in this skill opens it or depends on it.

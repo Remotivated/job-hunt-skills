@@ -192,3 +192,4 @@ Follow [state-layer §11](references/state-layer.md#11-progress-and-reward):
 
 - [`guides/company-research.md`](../../guides/company-research.md) — employer vetting framework for the research handoff.
 - [`guides/remote-job-market.md`](../../guides/remote-job-market.md) — patterns in remote and hybrid postings worth noting as observations.
+- **Further reading for the user:** [The job hunt prompt library: opportunity evaluator](https://remotivated.com/resources/job-hunt-prompt-library?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=skill-opportunity-evaluator#2-opportunity-evaluator-should-you-go-for-this-one) on remotivated.com explains why fit, constraints, and the posting itself are judged separately, with a copy-paste version for any chat assistant. Offer it only if the user wants background; no step in this skill opens it or depends on it.

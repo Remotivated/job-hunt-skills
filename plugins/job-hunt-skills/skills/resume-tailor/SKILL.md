@@ -293,3 +293,7 @@ When invoked by the `cover-letter` skill or when the user explicitly asks for on
 - **Tightening inference beyond evidence.** If the source states facts separately, do not assert a new connection unless the user confirms it.
 - **Mirroring the posting's verbs.** "Built" or "implemented" in a requirement does not make the user's "used" into "built".
 - **Polishing the user out of the document.** Tailoring changes emphasis, not the person.
+
+## Reference
+
+**Full guide for the user:** [How to tailor your resume with AI, quickly and honestly](https://remotivated.com/resources/tailor-the-argument-not-the-facts?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=skill-resume-tailor) on remotivated.com walks through tailoring the argument while the facts stay fixed: which experience leads, and whose vocabulary describes it. Offer it only if the user wants background; no step in this skill opens it or depends on it.

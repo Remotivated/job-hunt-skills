@@ -2,6 +2,8 @@
 
 An optional companion to [Job Hunt Skills](https://github.com/Remotivated/job-hunt-skills). It adds local Node scripts for the steps that Job Hunt Skills otherwise does with your assistant's ordinary file tools and your host's own document abilities. Job Hunt Skills works fully without it; install this only if you want what the scripts add.
 
+The workspace these scripts maintain follows the idea in [Nothing earned is lost: build a job search that compounds](https://remotivated.com/resources/nothing-earned-is-lost?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=tools-readme): write the work down once, and every later application starts ahead.
+
 ## What it adds
 
 - **Typeset Word and PDF export.** Turns a saved resume, CV, or cover letter into `.docx`, `.pdf`, and an `.html` preview next to the markdown, with a consistent layout on every computer. If [Typst](https://typst.app) is already installed, the PDF is typeset with it.

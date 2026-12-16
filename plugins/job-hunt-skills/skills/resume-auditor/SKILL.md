@@ -111,3 +111,9 @@ Close with the reward beats ([state-layer §11](references/state-layer.md#11-pro
 - **Vague feedback.** Show the specific rewrite.
 - **Rating everything NEEDS WORK.** Be decisive.
 - **Assuming resume format.** Audit the selected format on its own terms.
+
+## Reference
+
+**Further reading for the user:** [The job hunt prompt library: resume audit](https://remotivated.com/resources/job-hunt-prompt-library?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=skill-resume-auditor#1-resume-audit-the-30-second-test) on remotivated.com has a copy-paste version of this audit for any chat assistant: the 30-second read, a verdict, and the weakest bullets rewritten. Offer it only if the user wants background; no step in this skill opens it or depends on it.
+
+**Further reading for the user:** [ATS myths: what actually happens when you apply](https://remotivated.com/resources/ats-myths-for-remote-jobs?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=skill-resume-auditor) on remotivated.com explains what applicant tracking systems actually do with a resume, why the claim that they auto-reject 75% of applicants does not hold up, and which formatting choices keep a resume parsing cleanly. Offer it only if the user wants background; no step in this skill opens it or depends on it.

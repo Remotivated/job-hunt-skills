@@ -220,3 +220,7 @@ If the materials are clean and tied to an application, ask whether the user subm
 - **Letting "used" become "built".** Tool and platform names are the easiest place for authorship to creep in. Check the verb, not just the noun.
 - **Forgetting retractions.** A claim the user withdrew stays withdrawn in every later document and interview answer.
 - **Stopping at supported.** A supported claim the user could not talk through for two minutes still fails in the interview. Check the lead claims for that too.
+
+## Reference
+
+**Further reading for the user:** [How to tailor your resume with AI, quickly and honestly](https://remotivated.com/resources/tailor-the-argument-not-the-facts?utm_source=github&utm_medium=repo&utm_campaign=job-hunt-skills&utm_content=skill-claim-check) on remotivated.com describes how AI drafts drift into inflated titles, team sizes, and dates, and why the truth pass runs separately from tailoring. Offer it only if the user wants background; no step in this skill opens it or depends on it.
